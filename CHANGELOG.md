@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.1a1](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.10.1a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-speedtest/compare/0.10.0a8...0.10.1a1)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#116](https://github.com/OpenVoiceOS/ovos-skill-speedtest/pull/116) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.10.0a8](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.10.0a8) (2026-11-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-speedtest/compare/0.10.0a7...0.10.0a8)
@@ -440,17 +448,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-speedtest/compare/0.3.0a1...V0.3.0)
 
-**Merged pull requests:**
-
-- Release 0.3.0a1 [\#14](https://github.com/OpenVoiceOS/ovos-skill-speedtest/pull/14) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.3.0a1](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.3.0a1) (2024-11-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-speedtest/compare/0.2.5...0.3.0a1)
-
-**Merged pull requests:**
-
-- feat: gui animation [\#13](https://github.com/OpenVoiceOS/ovos-skill-speedtest/pull/13) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.2.5](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.2.5) (2024-11-15)
 
