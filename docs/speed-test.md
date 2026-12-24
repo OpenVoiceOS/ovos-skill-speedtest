@@ -67,7 +67,7 @@ The last three calls run after a failed test too.
 
 ## Data sent to speedtest.net
 
-The test sends and receives data with speedtest.net and with the selected test server, so these servers see the public IP address of your network. The share step sends the ping, the two speeds, the server ID and the byte counts to speedtest.net.
+The test exchanges data with speedtest.net and with the selected test server. To select that server, it first sends latency requests to up to five of the closest servers. All these servers see the public IP address of your network. The share step sends the ping, the two speeds, the server ID and the byte counts to speedtest.net.
 
 A test transfers data in both directions for the measurement. Consider this on a metered connection.
 
@@ -75,7 +75,7 @@ A test transfers data in both directions for the measurement. Consider this on a
 
 If a step fails, the skill speaks `error.dialog` and does not write the cause to the log. This includes the share step: if speedtest.net refuses the result, you hear the error and not the speeds.
 
-To find the cause, run `speedtest-cli --share` on the device, in the environment that runs OpenVoiceOS. It does the same steps and prints the error.
+To find the cause, run `speedtest-cli --share --no-pre-allocate` on the device, in the environment that runs OpenVoiceOS. It does the same network steps as the skill. If one of them fails, it prints the error.
 
 ---
 [← Prev](voice-commands.md) · [Home](index.md)
