@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.1a2](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.10.1a2) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-speedtest/compare/0.10.1a1...0.10.1a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#118](https://github.com/OpenVoiceOS/ovos-skill-speedtest/pull/118) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.10.1a1](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.10.1a1) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-speedtest/compare/0.10.0a8...0.10.1a1)
@@ -430,15 +438,10 @@
 **Merged pull requests:**
 
 - workshop 3.0.0 [\#17](https://github.com/OpenVoiceOS/ovos-skill-speedtest/pull/17) ([JarbasAl](https://github.com/JarbasAl))
-- small improvements nl-nl [\#16](https://github.com/OpenVoiceOS/ovos-skill-speedtest/pull/16) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.3.1a1](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.3.1a1) (2024-11-16)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-speedtest/compare/0.3.0...0.3.1a1)
-
-**Merged pull requests:**
-
-- nl-nl translation [\#15](https://github.com/OpenVoiceOS/ovos-skill-speedtest/pull/15) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.3.0](https://github.com/OpenVoiceOS/ovos-skill-speedtest/tree/0.3.0) (2024-11-15)
 
