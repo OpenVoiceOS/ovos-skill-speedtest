@@ -70,9 +70,9 @@ test_page = read("docs/speed-test.md")
 # Answers
 dialogs = {name: lines(f"locale/en-US/{name}.dialog")[0]
            for name in ("running", "result", "ping", "error")}
-readme_answers = [r[1].strip('"') for r in rows(readme, ["When", "It answers"])]
+readme_answers = [r[1].strip("`") for r in rows(readme, ["When", "It answers"])]
 check(readme_answers == list(dialogs.values()), "README answers differ from en-US dialogs")
-page_answers = {r[1].strip("`")[:-len(".dialog")]: r[2].strip('"')
+page_answers = {r[1].strip("`")[:-len(".dialog")]: r[2].strip("`")
                 for r in rows(commands, ["When", "Dialog file"])}
 check(page_answers == dialogs, "voice-commands answers differ from en-US dialogs")
 

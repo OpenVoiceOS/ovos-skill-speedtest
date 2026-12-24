@@ -33,10 +33,10 @@ The skill answers with these sentences:
 
 | When | It answers |
 | :--- | :--- |
-| the test starts | "Starting speedtest now, i will be back with the results in a moment." |
-| the test ends | "Your download speed is {down} Megabit per second and your upload speed is {up} Megabit per second." |
-| after the speeds | "ping is {ping} milliseconds" |
-| the test fails | "There was an error, i could not run a speedtest... sorry." |
+| the test starts | `Starting speedtest now, i will be back with the results in a moment.` |
+| the test ends | `Your download speed is {down} Megabit per second and your upload speed is {up} Megabit per second.` |
+| after the speeds | `ping is {ping} milliseconds` |
+| the test fails | `There was an error, i could not run a speedtest... sorry.` |
 
 `{down}`, `{up}` and `{ping}` are the measured numbers, with two decimals.
 

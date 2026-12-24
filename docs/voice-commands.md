@@ -28,10 +28,10 @@ Each sentence starts one full test. A question about one speed, such as "what is
 
 | When | Dialog file | en-US text |
 | :--- | :--- | :--- |
-| the test starts | `running.dialog` | "Starting speedtest now, i will be back with the results in a moment." |
-| the test ends | `result.dialog` | "Your download speed is {down} Megabit per second and your upload speed is {up} Megabit per second." |
-| after the speeds | `ping.dialog` | "ping is {ping} milliseconds" |
-| the test fails | `error.dialog` | "There was an error, i could not run a speedtest... sorry." |
+| the test starts | `running.dialog` | `Starting speedtest now, i will be back with the results in a moment.` |
+| the test ends | `result.dialog` | `Your download speed is {down} Megabit per second and your upload speed is {up} Megabit per second.` |
+| after the speeds | `ping.dialog` | `ping is {ping} milliseconds` |
+| the test fails | `error.dialog` | `There was an error, i could not run a speedtest... sorry.` |
 
 `{down}` and `{up}` are speeds in megabits per second. `{ping}` is a time in milliseconds. Each number has two decimals.
 
