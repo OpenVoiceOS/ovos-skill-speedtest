@@ -21,7 +21,7 @@ flowchart TD
         E --> F[show the speeds]
         F --> G[speak result.dialog and ping.dialog]
     end
-    test -- a step fails --> H[speak error.dialog]
+    test -- a step raises an error --> H[speak error.dialog]
     test -- all steps pass --> I[reset the faceplate and release the screen]
     H --> I
 ```
@@ -73,9 +73,11 @@ A test transfers data in both directions for the measurement. Consider this on a
 
 ## Failures
 
-If a step fails, the skill speaks `error.dialog` and does not write the cause to the log. This includes the share step: if speedtest.net refuses the result, you hear the error and not the speeds.
+If a step raises an error, the skill speaks `error.dialog` and does not write the cause to the log. This includes the share step: if speedtest.net refuses the result, you hear the error and not the speeds.
 
-To find the cause, run `speedtest-cli --share --no-pre-allocate` on the device, in the environment that runs OpenVoiceOS. It does the same network steps as the skill. If one of them fails, it prints the error.
+A failed request to the test server raises no error, because speedtest-cli ignores it. The skill can then speak a speed that is too low or `0.00`, or a ping of `1800000.00` milliseconds.
+
+To find the cause, run `speedtest-cli --share --no-pre-allocate` on the device, in the environment that runs OpenVoiceOS. It does the same network steps as the skill. If a step raises an error, the command prints it. If requests to the test server fail, the command prints no error, but the speeds are low or zero, or the ping is very high.
 
 ---
 [← Prev](voice-commands.md) · [Home](index.md)
